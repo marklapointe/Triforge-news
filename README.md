@@ -1,9 +1,9 @@
 # Triforge news
 
-What the [Triforge](https://github.com/Lejiww/Triforge) launcher shows on its home page, and the version it
+What the [Triforge](https://github.com/marklapointe/Triforge) launcher shows on its home page, and the version it
 announces. Triforge is a fan-made project with no link to Nintendo. The launcher reads one file, `news.json`, from the `main` branch of this repository:
 
-    https://raw.githubusercontent.com/Lejiww/Triforge-news/main/news.json
+    https://raw.githubusercontent.com/marklapointe/Triforge-news/main/news.json
 
 A change pushed to `main` is seen by the launchers at their next start (GitHub may take a few minutes). With no internet, the launcher shows the
 last copy it read, or the one it was built with.
@@ -15,7 +15,7 @@ last copy it read, or the one it was built with.
   "latest": {
     "version": "1.0.0",
     "date": "2026-12-24",
-    "url": "https://github.com/Lejiww/Triforge/releases/latest",
+    "url": "https://github.com/marklapointe/Triforge/releases/latest",
     "notes": "One plain sentence about this version."
   },
   "items": [
